@@ -104,3 +104,5 @@ Notes for the free tier:
 - A photo cannot confirm a diagnosis. Corns and warts are often separated in clinic by close examination.
 - Only the photo is analyzed. Videos are accepted but not analyzed yet.
 - Accuracy depends on the model and the photo quality. Do not use the output for medical decisions.
+
+##Live demo: https://askderma.onrender.com/
