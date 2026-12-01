@@ -1,0 +1,9 @@
+# requirements.txt
+# -----------------
+# Used by Hugging Face Spaces (and any host that does not read pyproject.toml).
+# Versions match uv.lock so the hosted app behaves like your local app.
+gradio==6.19.0
+groq==1.5.0
+deepgram-sdk==7.4.0
+pillow
+python-dotenv

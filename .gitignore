@@ -1,0 +1,10 @@
+# .gitignore
+# ----------
+# Files Git should never upload.
+
+.env                    # your private API keys (never commit this)
+.venv/                  # local virtual environment (recreated by "uv sync")
+__pycache__/
+*.pyc
+doctor_response.mp3     # generated audio
+AskDerma_report_*.html  # generated reports
